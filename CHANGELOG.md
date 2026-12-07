@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.6](https://github.com/mattmillerai/kneejerk/compare/v0.3.5...v0.3.6) (2026-12-07)
+
+
+### Dependencies
+
+* bump goquery and golang.org/x/net ([#31](https://github.com/mattmillerai/kneejerk/issues/31)) ([bc74c4d](https://github.com/mattmillerai/kneejerk/commit/bc74c4d14885ed57df5917f36ecfc02d39469546))
+
 ## [0.3.5](https://github.com/mattmillerai/kneejerk/compare/v0.3.4...v0.3.5) (2026-11-17)
 
 
